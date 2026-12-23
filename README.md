@@ -95,11 +95,12 @@
 <br />
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green.svg" />
-    <img alt="3D Contribution Graph" src="./profile-3d-contrib/profile-night-green.svg" />
-  </picture>
+  <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="GitHub Profile Details" />
+</div>
+
+<div align="center">
+  <img src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" height="190" alt="Repos per Language" />
+  <img src="./profile-summary-card-output/github_dark/4-productive-time.svg" height="190" alt="Productive Time" />
 </div>
 
 ###
