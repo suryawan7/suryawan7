@@ -95,7 +95,11 @@
 <br />
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/suryawan7/suryawan7/output/snake.svg" alt="Contribution snake animation" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green.svg" />
+    <img alt="3D Contribution Graph" src="./profile-3d-contrib/profile-night-green.svg" />
+  </picture>
 </div>
 
 ###
